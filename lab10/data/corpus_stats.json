@@ -1,0 +1,187 @@
+{
+  "seed": 42,
+  "cap_per_doc": 30,
+  "target_chars": 1100,
+  "documents": 26,
+  "chunks": 418,
+  "by_language": {
+    "en": 378,
+    "uk": 40
+  },
+  "by_type": {
+    "rfc": 155,
+    "guide": 129,
+    "attack": 39,
+    "docs": 32,
+    "wiki": 53,
+    "report": 10
+  },
+  "by_sensitivity": {
+    "public": 398,
+    "restricted": 10,
+    "internal": 10
+  },
+  "chunk_chars": {
+    "min": 120,
+    "avg": 807,
+    "max": 1944
+  },
+  "per_doc": {
+    "rfc9293": {
+      "chunks_before_cap": 195,
+      "chunks_kept": 30,
+      "restricted_before_cap": 0,
+      "sections": 85
+    },
+    "rfc768": {
+      "chunks_before_cap": 3,
+      "chunks_kept": 3,
+      "restricted_before_cap": 0,
+      "sections": 1
+    },
+    "rfc792": {
+      "chunks_before_cap": 16,
+      "chunks_kept": 16,
+      "restricted_before_cap": 0,
+      "sections": 2
+    },
+    "rfc4987": {
+      "chunks_before_cap": 45,
+      "chunks_kept": 30,
+      "restricted_before_cap": 0,
+      "sections": 17
+    },
+    "rfc2827": {
+      "chunks_before_cap": 16,
+      "chunks_kept": 16,
+      "restricted_before_cap": 1,
+      "sections": 8
+    },
+    "rfc4949": {
+      "chunks_before_cap": 714,
+      "chunks_kept": 30,
+      "restricted_before_cap": 3,
+      "sections": 20
+    },
+    "rfc7011": {
+      "chunks_before_cap": 142,
+      "chunks_kept": 30,
+      "restricted_before_cap": 0,
+      "sections": 88
+    },
+    "nist_800_94": {
+      "chunks_before_cap": 386,
+      "chunks_kept": 30,
+      "restricted_before_cap": 14,
+      "sections": 120
+    },
+    "nist_800_61": {
+      "chunks_before_cap": 418,
+      "chunks_kept": 30,
+      "restricted_before_cap": 10,
+      "sections": 77
+    },
+    "nist_800_41": {
+      "chunks_before_cap": 179,
+      "chunks_kept": 30,
+      "restricted_before_cap": 27,
+      "sections": 34
+    },
+    "nist_800_92": {
+      "chunks_before_cap": 184,
+      "chunks_kept": 30,
+      "restricted_before_cap": 8,
+      "sections": 39
+    },
+    "mitre_t1046": {
+      "chunks_before_cap": 15,
+      "chunks_kept": 15,
+      "restricted_before_cap": 3,
+      "sections": 7
+    },
+    "mitre_t1110": {
+      "chunks_before_cap": 7,
+      "chunks_kept": 7,
+      "restricted_before_cap": 0,
+      "sections": 8
+    },
+    "mitre_t1498": {
+      "chunks_before_cap": 5,
+      "chunks_kept": 5,
+      "restricted_before_cap": 0,
+      "sections": 5
+    },
+    "mitre_t1040": {
+      "chunks_before_cap": 12,
+      "chunks_kept": 12,
+      "restricted_before_cap": 0,
+      "sections": 8
+    },
+    "suricata_docs": {
+      "chunks_before_cap": 1402,
+      "chunks_kept": 30,
+      "restricted_before_cap": 95,
+      "sections": 594
+    },
+    "snort_rules": {
+      "chunks_before_cap": 2,
+      "chunks_kept": 2,
+      "restricted_before_cap": 1,
+      "sections": 1
+    },
+    "cisa_dos": {
+      "chunks_before_cap": 9,
+      "chunks_kept": 9,
+      "restricted_before_cap": 0,
+      "sections": 1
+    },
+    "wiki_en_syn_flood": {
+      "chunks_before_cap": 5,
+      "chunks_kept": 5,
+      "restricted_before_cap": 0,
+      "sections": 3
+    },
+    "wiki_en_port_scanner": {
+      "chunks_before_cap": 18,
+      "chunks_kept": 18,
+      "restricted_before_cap": 0,
+      "sections": 11
+    },
+    "wiki_uk_dos": {
+      "chunks_before_cap": 18,
+      "chunks_kept": 18,
+      "restricted_before_cap": 0,
+      "sections": 7
+    },
+    "wiki_uk_ids": {
+      "chunks_before_cap": 8,
+      "chunks_kept": 8,
+      "restricted_before_cap": 0,
+      "sections": 6
+    },
+    "wiki_uk_firewall": {
+      "chunks_before_cap": 4,
+      "chunks_kept": 4,
+      "restricted_before_cap": 0,
+      "sections": 2
+    },
+    "report_lr1": {
+      "chunks_before_cap": 3,
+      "chunks_kept": 3,
+      "restricted_before_cap": 0,
+      "sections": 1
+    },
+    "report_lr3": {
+      "chunks_before_cap": 3,
+      "chunks_kept": 3,
+      "restricted_before_cap": 0,
+      "sections": 1
+    },
+    "report_lr4": {
+      "chunks_before_cap": 4,
+      "chunks_kept": 4,
+      "restricted_before_cap": 0,
+      "sections": 1
+    }
+  }
+}

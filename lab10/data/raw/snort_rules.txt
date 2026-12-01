@@ -1,0 +1,35 @@
+Rules
+Rules tell Snort how to detect interesting conditions, such as an attack, and what to do when the condition is detected. Here is an example rule:
+
+alert tcp any any -> 192.168.1.1 80 ( msg:"A ha!"; content:"attack"; sid:1; )
+The structure is:
+
+action proto source dir dest ( body )
+Where:
+
+action - tells Snort what to do when a rule "fires", ie when the signature matches. In this case Snort will log the event. It can also do thing like block the flow when running inline.
+
+proto - tells Snort what protocol applies. This may be ip, icmp, tcp, udp, http, etc.
+
+source - specifies the sending IP address and port, either of which can be the keyword any, which is a wildcard.
+
+dir - must be either unidirectional as above or bidirectional indicated by <>.
+
+dest - similar to source but indicates the receiving end.
+
+body - detection and other information contained in parenthesis.
+
+There are many rule options available to construct as sophisticated a signature as needed. In this case we are simply looking for the "attack" in any TCP packet. A better rule might look like this:
+
+alert http
+(
+    msg:"Gotcha!";
+    flow:established, to_server;
+    http_uri:"attack";
+    sid:2;
+)
+Note that these examples have a sid option, which indicates the signature ID. In general rules are specified by gid:sid:rev notation, where gid is the generator ID and rev is the revision of the rule. By default, text rules are gid 1 and shared-object (SO) rules are gid 3. The various components within Snort that generate events have 1XX gids, for example the decoder is gid 116. You can list the internal gids and sids with these commands:
+
+$ snort --list-gids
+$ snort --list-builtin
+For details on these and other options, see the reference section.

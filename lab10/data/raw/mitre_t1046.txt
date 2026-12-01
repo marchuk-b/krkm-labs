@@ -1,0 +1,275 @@
+Network Service Discovery
+Adversaries may attempt to get a listing of services running on remote hosts and local network infrastructure devices, including those that may be vulnerable to remote software exploitation. Common methods to acquire this information include port, vulnerability, and/or wordlist scans using tools that are brought onto a system.[1]
+
+Within cloud environments, adversaries may attempt to discover services running on other cloud hosts. Additionally, if the cloud environment is connected to an on-premises environment, adversaries may be able to identify services running on non-cloud systems as well.
+
+Within macOS environments, adversaries may use the native Bonjour application to discover services running on other macOS hosts within a network. The Bonjour mDNSResponder daemon automatically registers and advertises a host’s registered services on the network. For example, adversaries can use a mDNS query (such as dns-sd -B _ssh._tcp .) to find other systems broadcasting the ssh service.[2][3]
+
+ID: T1046
+Sub-techniques:  No sub-techniques
+ⓘ
+Tactic: Discovery
+ⓘ
+Platforms: Containers, IaaS, Linux, Network Devices, Windows, macOS
+Contributors: Aaron Sullivan aka ZerkerEOD; Praetorian
+Version: 3.2
+Created: 31 May 2017
+Last Modified: 03 November 2026
+Version Permalink
+Procedure Examples
+ID	Name	Description
+C0063	2025 Poland Wiper Attacks	
+During the 2025 Poland Wiper Attacks, the adversaries utilized Ping, the Advanced Port Scanner and Advanced IP Scanner to enumerate network devices.[4]
+
+G1030	Agrius	
+Agrius used the open-source port scanner WinEggDrop to perform detailed scans of hosts of interest in victim networks.[5]
+
+C0064	AI-Assisted Breach of Mexico's Government Infrastructure	
+During the AI-Assisted Breach of Mexico's Government Infrastructure, the adversary instructed Claude Code to use BACKUPOSINT v9.0 APEX PREDATOR to enumerate ports on victim devices and fed it into OpenAI’s GPT-4.1 API for analysis along with other system information.[6]
+
+C0062	Anthropic AI-orchestrated Campaign	
+During the Anthropic AI-orchestrated Campaign, the adversary used Claude Code to enumerate internal network services and endpoints across targeted environments using browser automation via MCP, including databases, container registries, admin interfaces, and workflow orchestration platforms.[7]
+
+G0050	APT32	
+APT32 performed network scanning on the network to search for open ports, services, OS finger-printing, and other vulnerabilities.[8]
+
+G0087	APT39	
+APT39 has used CrackMapExec and a custom port scanner known as BLUETORCH for network scanning.[9][10]
+
+G0096	APT41	
+APT41 used a malware variant called WIDETONE to conduct port scans on specified subnets.[11]
+
+S0093	Backdoor.Oldrea	
+Backdoor.Oldrea can use a network scanning module to identify ICS-related ports.[12]
+
+G0135	BackdoorDiplomacy	
+BackdoorDiplomacy has used SMBTouch, a vulnerability scanner, to determine whether a target is vulnerable to EternalBlue malware.[13]
+
+S9045	BACKUPOSINT v9.0 APEX PREDATOR	
+BACKUPOSINT v9.0 APEX PREDATOR has enumerated the ports on victim systems within the victim environment.[6]
+
+S1081	BADHATCH	
+BADHATCH can check for open ports on a computer by establishing a TCP connection.[14]
+
+G1043	BlackByte	
+BlackByte has used tools such as NetScan to enumerate network services in victim environments.[15]
+
+S1180	BlackByte Ransomware	
+BlackByte Ransomware identifies remote systems via active directory queries for hostnames prior to launching remote ransomware payloads.[16]
+
+S0089	BlackEnergy	
+BlackEnergy has conducted port scans on a host.[17]
+
+G0098	BlackTech	
+BlackTech has used the SNScan tool to find other potential targets on victim networks.[18]
+
+S1063	Brute Ratel C4	
+Brute Ratel C4 can conduct port scanning against targeted systems.[19]
+
+C0018	C0018	
+During C0018, the threat actors used the SoftPerfect Network Scanner for network scanning.[20]
+
+C0027	C0027	
+During C0027, used RustScan to scan for open ports on targeted ESXi appliances.[21]
+
+S0572	Caterpillar WebShell	
+Caterpillar WebShell has a module to use a port scanner on a system.[22]
+
+G0114	Chimera	
+Chimera has used the get -b -e -p command for network scanning as well as a custom Python tool packed into a Windows executable named Get.exe to scan IP ranges for HTTP.[23]
+
+S0020	China Chopper	
+China Chopper's server component can spider authentication portals.[24]
+
+G0080	Cobalt Group	
+Cobalt Group leveraged an open-source tool called SoftPerfect Network Scanner to perform network scanning.[25][26][27]
+
+S0154	Cobalt Strike	
+Cobalt Strike can perform port scans from an infected host.[28][29][30]
+
+S0608	Conficker	
+Conficker scans for other machines to infect.[31]
+
+C0004	CostaRicto	
+During CostaRicto, the threat actors employed nmap and pscan to scan target environments.[32]
+
+G0105	DarkVishnya	
+DarkVishnya performed port scanning to obtain the list of active services.[33]
+
+G1003	Ember Bear	
+Ember Bear has used tools such as NMAP for remote system discovery and enumeration in victim environments.[34]
+
+S0363	Empire	
+Empire can perform port scans from an infected host.[35]
+
+G1016	FIN13	
+FIN13 has utilized nmap for reconnaissance efforts. FIN13 has also scanned for internal MS-SQL servers in a compromised network.[36][37]
+
+G0037	FIN6	
+FIN6 used publicly available tools (including Microsoft's built-in SQL querying tool, osql.exe) to map the internal network and conduct reconnaissance against Active Directory, Structured Query Language (SQL) servers, and NetBIOS.[38]
+
+G0117	Fox Kitten	
+Fox Kitten has used tools including NMAP to conduct broad scanning to identify open ports.[39][40]
+
+S1144	FRP	
+As part of load balancing FRP can set healthCheck.type = "tcp" or healthCheck.type = "http" to check service status on specific hosts with TCPing or an HTTP request.[41]
+
+S0061	HDoor	
+HDoor scans to identify open ports on the victim.[42]
+
+S0698	HermeticWizard	
+HermeticWizard has the ability to scan ports on a compromised network.[43]
+
+S0601	Hildegard	
+Hildegard has used masscan to look for kubelets in the internal Kubernetes network.[44]
+
+C0038	HomeLand Justice	
+During HomeLand Justice, threat actors executed the Advanced Port Scanner tool on compromised systems.[45][46]
+
+G1032	INC Ransom	
+INC Ransom has used NETSCAN.EXE for internal reconnaissance.[47][48]
+
+S0604	Industroyer	
+Industroyer uses a custom port scanner to map out a network.[49]
+
+S0260	InvisiMole	
+InvisiMole can scan the network for open ports and vulnerable instances of RDP and SMB protocols.[50]
+
+S0250	Koadic	
+Koadic can scan for open TCP ports on the target network.[51]
+
+G0032	Lazarus Group	
+Lazarus Group has used nmap from a router VM to scan ports on systems within the restricted segment of an enterprise network.[52]
+
+G0077	Leafminer	
+Leafminer scanned network services to search for vulnerabilities in the victim system.[53]
+
+S1185	LightSpy	
+To collect data on the host's Wi-Fi connection history, LightSpy reads the /Library/Preferences/SystemConfiguration/com.apple.airport.preferences.plist file.It also utilizes Apple's CWWiFiClient API to scan for nearby Wi-Fi networks and obtain data on the SSID, security type, and RSSI (signal strength) values.[54]
+
+G0030	Lotus Blossom	
+Lotus Blossom has used port scanners to enumerate services on remote hosts.[55]
+
+S0532	Lucifer	
+Lucifer can scan for open ports including TCP ports 135 and 1433.[56]
+
+G0059	Magic Hound	
+Magic Hound has used KPortScan 3.0 to perform SMB, RDP, and LDAP scanning.[57]
+
+G1051	Medusa Group	
+Medusa Group has the capability to use living off the land (LOTL) binaries to perform network enumeration.[58] Medusa Group has also utilized the publicly available scanning tool SoftPerfect Network Scanner (netscan.exe) to discover device hostnames and network services.[59]
+
+G0045	menuPass	
+menuPass has used tcping.exe, similar to Ping, to probe port status on systems of interest.[60]
+
+S1146	MgBot	
+MgBot includes modules for performing HTTP and server service scans.[61]
+
+S0233	MURKYTOP	
+MURKYTOP has the capability to scan for open ports on hosts in a connected network.[24]
+
+G0129	Mustang Panda	
+Mustang Panda has leveraged NBTscan to scan IP networks.[62]
+
+G0019	Naikon	
+Naikon has used the LadonGo scanner to scan target networks.[63]
+
+S0590	NBTscan	
+NBTscan can be used to scan IP networks.[64][65]
+
+G1059	NIMBUS MANTICORE	
+NIMBUS MANTICORE has utilized PowerShell scripts to conduct ping and port scanning of victim subnets.[66]
+
+G0049	OilRig	
+OilRig has used the publicly available tool SoftPerfect Network Scanner as well as a custom tool called GOLDIRONY to conduct network scanning.[67]
+
+C0014	Operation Wocao	
+During Operation Wocao, threat actors scanned for open ports and used nbtscan to find NETBIOS nameservers.[68]
+
+S0598	P.A.S. Webshell	
+P.A.S. Webshell can scan networks for open ports and listening services.[69]
+
+S0683	Peirates	
+Peirates can initiate a port scan against a given IP address.[70]
+
+S0378	PoshC2	
+PoshC2 can perform port scans from an infected host.[71]
+
+S0192	Pupy	
+Pupy has a built-in module for port scanning.[72]
+
+S0583	Pysa	
+Pysa can perform network reconnaissance using the Advanced Port Scanner tool.[73]
+
+S0458	Ramsay	
+Ramsay can scan for systems that are vulnerable to the EternalBlue exploit.[74][75]
+
+G1039	RedCurl	
+RedCurl has used netstat to check if port 4119 is open.[76]
+
+S0125	Remsec	
+Remsec has a plugin that can perform ARP scanning as well as port scanning.[77]
+
+G0106	Rocke	
+Rocke conducted scanning for exposed TCP port 7001 as well as SSH and Redis servers.[78][79]
+
+S1073	Royal	
+Royal can scan the network interfaces of targeted systems.[80]
+
+G1045	Salt Typhoon	
+Salt Typhoon has scanned open ports and services within the victim environment.[81]
+
+S0692	SILENTTRINITY	
+SILENTTRINITY can scan for open ports on a compromised machine.[82]
+
+S0374	SpeakUp	
+SpeakUp checks for availability of specific ports on servers.[83]
+
+G0039	Suckfly	
+Suckfly the victim's internal network for hosts with ports 8080, 5900, and 40 open.[84]
+
+G0139	TeamTNT	
+TeamTNT has used masscan to search for open Docker API ports and Kubernetes clusters.[85][44][86] TeamTNT has also used malware that utilizes zmap and zgrab to search for vulnerable services in cloud environments.[87]
+
+G0027	Threat Group-3390	
+Threat Group-3390 actors use the Hunter tool to conduct network service discovery for vulnerable systems.[88][89]
+
+G0081	Tropic Trooper	
+Tropic Trooper used pr and an openly available tool to scan for open ports on target systems.[90][91]
+
+G1017	Volt Typhoon	
+Volt Typhoon has used commercial tools, LOTL utilities, and appliances already present on the system for network service discovery.[92]
+
+S0341	Xbash	
+Xbash can perform port scanning of TCP and UDP ports.[93]
+
+S0117	XTunnel	
+XTunnel is capable of probing the network for open ports.[94]
+
+S0412	ZxShell	
+ZxShell can launch port scans.[11][95]
+
+Mitigations
+ID	Mitigation	Description
+M1042	Disable or Remove Feature or Program	
+Ensure that unnecessary ports and services are closed to prevent risk of discovery and potential exploitation.
+
+M1031	Network Intrusion Prevention	
+Use network intrusion detection/prevention systems to detect and prevent remote service scans.
+
+M1030	Network Segmentation	
+Ensure proper network segmentation is followed to protect critical servers and devices.
+
+Detection Strategy
+ID	Name	Analytic ID	Analytic Description
+DET0376	Behavioral Detection Strategy for Network Service Discovery Across Platforms	AN1057	
+Detects processes performing network enumeration (e.g., port scans, service probing) by correlating process creation, socket connections, and sequential destination IP probing within a time window.
+
+AN1058	
+Detects use of network scanning utilities or scripts performing rapid connections to multiple services or hosts using auditd and netflow/pcap telemetry.
+
+AN1059	
+Detects Bonjour-based mDNS enumeration or use of system tools (e.g., dns-sd, nmap) to find active services via multicast probing or targeted scans.
+
+AN1060	
+Detects lateral discovery or container breakout attempts using netcat, curl, or custom binaries probing other services within the same namespace or VPC subnet.
