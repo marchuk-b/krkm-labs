@@ -1,1 +1,10 @@
+# Default
 .venv/
+__pycache__/
+
+
+# lab10
+# Generated part
+chunking/
+index/
+docs/
